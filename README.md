@@ -1,0 +1,2 @@
+## SNAPSTYLE
+### Screenshot Beautifier
